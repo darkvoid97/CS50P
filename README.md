@@ -44,3 +44,4 @@ As per the course's [Policy](https://cs50.harvard.edu/python/honesty/):
 
 ## Others
 - ### [CS50x Problem Sets and Additional Practices solutions](https://github.com/darkvoid97/CS50x/)
+- ### [CS50AI Projects solutions](https://github.com/darkvoid97/CS50AI)
